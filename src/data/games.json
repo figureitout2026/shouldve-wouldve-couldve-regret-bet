@@ -1,1 +1,30 @@
-PLACEHOLDER
+{
+  "finished_yesterday": {
+    "NFL": [
+      {
+        "id": "401873079",
+        "name": "Green Bay Packers at Los Angeles Rams",
+        "shortName": "GB @ LAR",
+        "date": "2026-11-26T01:00Z",
+        "status": "Final",
+        "away": {
+          "team": "Green Bay Packers",
+          "abbr": "GB",
+          "score": "13"
+        },
+        "home": {
+          "team": "Los Angeles Rams",
+          "abbr": "LAR",
+          "score": "26"
+        },
+        "closing_odds": {
+          "spread_details": "LAR -2.5",
+          "overUnder": 43.5,
+          "awayMoneyline": 120,
+          "homeMoneyline": -142,
+          "spread": -2.5
+        }
+      }
+    ]
+  }
+}
