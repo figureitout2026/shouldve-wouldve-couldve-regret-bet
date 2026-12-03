@@ -1,1 +1,30 @@
-PLACEHOLDER_CONTENT
+{
+  "finished_yesterday": {
+    "NFL": [
+      {
+        "id": "401873094",
+        "name": "Carolina Panthers at Tampa Bay Buccaneers",
+        "shortName": "CAR @ TB",
+        "date": "2026-12-01T01:15Z",
+        "status": "Final",
+        "away": {
+          "team": "Carolina Panthers",
+          "abbr": "CAR",
+          "score": "38"
+        },
+        "home": {
+          "team": "Tampa Bay Buccaneers",
+          "abbr": "TB",
+          "score": "20"
+        },
+        "closing_odds": {
+          "spread_details": "TB -3.5",
+          "overUnder": 45.5,
+          "awayMoneyline": 155,
+          "homeMoneyline": -185,
+          "spread": -3.5
+        }
+      }
+    ]
+  }
+}
