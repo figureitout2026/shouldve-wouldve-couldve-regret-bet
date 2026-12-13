@@ -1,1 +1,30 @@
-PLACEHOLDER
+{
+  "finished_yesterday": {
+    "NFL": [
+      {
+        "id": "401873109",
+        "name": "Minnesota Vikings at New England Patriots",
+        "shortName": "MIN @ NE",
+        "date": "2026-12-11T01:15Z",
+        "status": "Final",
+        "away": {
+          "team": "Minnesota Vikings",
+          "abbr": "MIN",
+          "score": "10"
+        },
+        "home": {
+          "team": "New England Patriots",
+          "abbr": "NE",
+          "score": "9"
+        },
+        "closing_odds": {
+          "spread_details": "MIN -4.5",
+          "overUnder": 39.5,
+          "awayMoneyline": -232,
+          "homeMoneyline": 193,
+          "provider": "DraftKings"
+        }
+      }
+    ]
+  }
+}
