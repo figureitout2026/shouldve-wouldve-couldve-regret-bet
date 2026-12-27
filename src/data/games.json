@@ -1,1 +1,29 @@
-PLACEHOLDER_CONTENT
+{
+  "finished_yesterday": {
+    "NFL": [
+      {
+        "away": {
+          "team": "Houston Texans",
+          "abbr": "HOU",
+          "score": 17
+        },
+        "home": {
+          "team": "Philadelphia Eagles",
+          "abbr": "PHI",
+          "score": 24
+        },
+        "shortName": "HOU @ PHI",
+          "name": "Houston Texans at Philadelphia Eagles",
+          "status": "Final",
+          "closing_odds": {
+            "spread_details": "HOU -6.5",
+            "overUnder": 35.5,
+            "awayMoneyline": -280,
+            "homeMoneyline": 230
+          },
+          "date": "2026-12-25T01:15Z"
+        }
+      ]
+    }
+  }
+}
