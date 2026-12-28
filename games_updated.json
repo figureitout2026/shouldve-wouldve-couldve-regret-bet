@@ -154,6 +154,226 @@
           "homeMoneyline": -351
         },
         "date": "2026-12-27T01:00Z"
+      },
+      {
+        "away": {
+          "team": "New England Patriots",
+          "abbr": "NE",
+          "score": 23
+        },
+        "home": {
+          "team": "Kansas City Chiefs",
+          "abbr": "KC",
+          "score": 20
+        },
+        "shortName": "NE @ KC",
+        "name": "New England Patriots at Kansas City Chiefs",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "KC -11.5",
+          "overUnder": 37.5,
+          "awayMoneyline": 495,
+          "homeMoneyline": -680
+        },
+        "date": "2026-12-22T01:15Z"
+      },
+      {
+        "away": {
+          "team": "Tampa Bay Buccaneers",
+          "abbr": "TB",
+          "score": 26
+        },
+        "home": {
+          "team": "Atlanta Falcons",
+          "abbr": "ATL",
+          "score": 9
+        },
+        "shortName": "TB @ ATL",
+        "name": "Tampa Bay Buccaneers at Atlanta Falcons",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "TB -3",
+          "overUnder": 41.5,
+          "awayMoneyline": -174,
+          "homeMoneyline": 147
+        },
+        "date": "2026-12-27T18:00Z"
+      },
+      {
+        "away": {
+          "team": "Los Angeles Chargers",
+          "abbr": "LAC",
+          "score": 22
+        },
+        "home": {
+          "team": "Miami Dolphins",
+          "abbr": "MIA",
+          "score": 20
+        },
+        "shortName": "LAC @ MIA",
+        "name": "Los Angeles Chargers at Miami Dolphins",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "LAC -4.5",
+          "overUnder": 42.5,
+          "awayMoneyline": -215,
+          "homeMoneyline": 179
+        },
+        "date": "2026-12-27T18:00Z"
+      },
+      {
+        "away": {
+          "team": "Arizona Cardinals",
+          "abbr": "ARI",
+          "score": 16
+        },
+        "home": {
+          "team": "New Orleans Saints",
+          "abbr": "NO",
+          "score": 41
+        },
+        "shortName": "ARI @ NO",
+        "name": "Arizona Cardinals at New Orleans Saints",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "NO -7.5",
+          "overUnder": 44.5,
+          "awayMoneyline": 293,
+          "homeMoneyline": -367
+        },
+        "date": "2026-12-27T18:00Z"
+      },
+      {
+        "away": {
+          "team": "New England Patriots",
+          "abbr": "NE",
+          "score": 0
+        },
+        "home": {
+          "team": "New York Jets",
+          "abbr": "NYJ",
+          "score": 34
+        },
+        "shortName": "NE @ NYJ",
+        "name": "New England Patriots at New York Jets",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "NYJ -2.5",
+          "overUnder": 41.5,
+          "awayMoneyline": 115,
+          "homeMoneyline": -136
+        },
+        "date": "2026-12-27T18:00Z"
+      },
+      {
+        "away": {
+          "team": "Carolina Panthers",
+          "abbr": "CAR",
+          "score": 16
+        },
+        "home": {
+          "team": "Pittsburgh Steelers",
+          "abbr": "PIT",
+          "score": 6
+        },
+        "shortName": "CAR @ PIT",
+        "name": "Carolina Panthers at Pittsburgh Steelers",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "CAR -3",
+          "overUnder": 43.5,
+          "awayMoneyline": -168,
+          "homeMoneyline": 141
+        },
+        "date": "2026-12-27T18:00Z"
+      },
+      {
+        "away": {
+          "team": "Cleveland Browns",
+          "abbr": "CLE",
+          "score": 20
+        },
+        "home": {
+          "team": "Baltimore Ravens",
+          "abbr": "BAL",
+          "score": 23
+        },
+        "shortName": "CLE @ BAL",
+        "name": "Cleveland Browns at Baltimore Ravens",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "BAL -2.5",
+          "overUnder": 42.5,
+          "awayMoneyline": 111,
+          "homeMoneyline": -132
+        },
+        "date": "2026-12-27T18:00Z"
+      },
+      {
+        "away": {
+          "team": "Tennessee Titans",
+          "abbr": "TEN",
+          "score": 10
+        },
+        "home": {
+          "team": "Las Vegas Raiders",
+          "abbr": "LV",
+          "score": 16
+        },
+        "shortName": "TEN @ LV",
+        "name": "Tennessee Titans at Las Vegas Raiders",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "LV -1.5",
+          "overUnder": 52.5,
+          "awayMoneyline": 111,
+          "homeMoneyline": -131
+        },
+        "date": "2026-12-27T21:05Z"
+      },
+      {
+        "away": {
+          "team": "San Francisco 49ers",
+          "abbr": "SF",
+          "score": 9
+        },
+        "home": {
+          "team": "Kansas City Chiefs",
+          "abbr": "KC",
+          "score": 20
+        },
+        "shortName": "SF @ KC",
+        "name": "San Francisco 49ers at Kansas City Chiefs",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "SF -1.5",
+          "overUnder": 47.5,
+          "awayMoneyline": -116,
+          "homeMoneyline": -102
+        },
+        "date": "2026-12-27T21:25Z"
+      },
+      {
+        "away": {
+          "team": "Jacksonville Jaguars",
+          "abbr": "JAX",
+          "score": 30
+        },
+        "home": {
+          "team": "Dallas Cowboys",
+          "abbr": "DAL",
+          "score": 24
+        },
+        "shortName": "JAX @ DAL",
+        "name": "Jacksonville Jaguars at Dallas Cowboys",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "JAX -3",
+          "overUnder": 56.5,
+          "awayMoneyline": -162,
+          "homeMoneyline": 137
+        },
+        "date": "2026-12-28T01:20Z"
       }
     ],
     "CollegeFootball": [
@@ -618,6 +838,50 @@
           "homeMoneyline": -180
         },
         "date": "2026-12-27T00:30Z"
+      },
+      {
+        "away": {
+          "team": "App State Mountaineers",
+          "abbr": "APP",
+          "score": 45
+        },
+        "home": {
+          "team": "Middle Tennessee Blue Raiders",
+          "abbr": "MTSU",
+          "score": 10
+        },
+        "shortName": "APP VS MTSU",
+        "name": "App State Mountaineers at Middle Tennessee Blue Raiders",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "APP -7",
+          "overUnder": 49.5,
+          "awayMoneyline": -270,
+          "homeMoneyline": 220
+        },
+        "date": "2026-12-21T16:00Z"
+      },
+      {
+        "away": {
+          "team": "Western Michigan Broncos",
+          "abbr": "WMU",
+          "score": 17
+        },
+        "home": {
+          "team": "Texas State Bobcats",
+          "abbr": "TXST",
+          "score": 65
+        },
+        "shortName": "WMU VS TXST",
+        "name": "Western Michigan Broncos at Texas State Bobcats",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "TXST -16.5",
+          "overUnder": 59.5,
+          "awayMoneyline": 490,
+          "homeMoneyline": -675
+        },
+        "date": "2026-12-21T19:30Z"
       }
     ],
     "MLB": [],
@@ -1347,6 +1611,270 @@
           "homeMoneyline": 140
         },
         "date": "2026-12-27T03:00Z"
+      },
+      {
+        "away": {
+          "team": "Washington Capitals",
+          "abbr": "WSH",
+          "score": 3
+        },
+        "home": {
+          "team": "Toronto Maple Leafs",
+          "abbr": "TOR",
+          "score": 0
+        },
+        "shortName": "WSH @ TOR",
+        "name": "Washington Capitals at Toronto Maple Leafs",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "WSH -148",
+          "overUnder": 6.5,
+          "awayMoneyline": -148,
+          "homeMoneyline": 124
+        },
+        "date": "2026-12-21T19:00Z"
+      },
+      {
+        "away": {
+          "team": "St. Louis Blues",
+          "abbr": "STL",
+          "score": 7
+        },
+        "home": {
+          "team": "Florida Panthers",
+          "abbr": "FLA",
+          "score": 5
+        },
+        "shortName": "STL @ FLA",
+        "name": "St. Louis Blues at Florida Panthers",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "FLA -225",
+          "overUnder": 6.5,
+          "awayMoneyline": 185,
+          "homeMoneyline": -225
+        },
+        "date": "2026-12-22T00:00Z"
+      },
+      {
+        "away": {
+          "team": "Columbus Blue Jackets",
+          "abbr": "CBJ",
+          "score": 4
+        },
+        "home": {
+          "team": "Philadelphia Flyers",
+          "abbr": "PHI",
+          "score": 3
+        },
+        "shortName": "CBJ @ PHI",
+        "name": "Columbus Blue Jackets at Philadelphia Flyers",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "CBJ -115",
+          "overUnder": 5.5,
+          "awayMoneyline": -115,
+          "homeMoneyline": -105
+        },
+        "date": "2026-12-22T00:00Z"
+      },
+      {
+        "away": {
+          "team": "Utah Mammoth",
+          "abbr": "UTA",
+          "score": 1
+        },
+        "home": {
+          "team": "Vancouver Canucks",
+          "abbr": "VAN",
+          "score": 5
+        },
+        "shortName": "UTA @ VAN",
+        "name": "Utah Mammoth at Vancouver Canucks",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "UTAH -290",
+          "overUnder": 6.5,
+          "awayMoneyline": -290,
+          "homeMoneyline": 235
+        },
+        "date": "2026-12-22T02:00Z"
+      },
+      {
+        "away": {
+          "team": "Carolina Hurricanes",
+          "abbr": "CAR",
+          "score": 1
+        },
+        "home": {
+          "team": "Vegas Golden Knights",
+          "abbr": "VGK",
+          "score": 4
+        },
+        "shortName": "CAR @ VGK",
+        "name": "Carolina Hurricanes at Vegas Golden Knights",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "CAR -162",
+          "overUnder": 6.5,
+          "awayMoneyline": -162,
+          "homeMoneyline": 136
+        },
+        "date": "2026-12-22T03:00Z"
+      },
+      {
+        "away": {
+          "team": "Philadelphia Flyers",
+          "abbr": "PHI",
+          "score": 1
+        },
+        "home": {
+          "team": "Chicago Blackhawks",
+          "abbr": "CHI",
+          "score": 3
+        },
+        "shortName": "PHI @ CHI",
+        "name": "Philadelphia Flyers at Chicago Blackhawks",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "PHI -135",
+          "overUnder": 5.5,
+          "awayMoneyline": -135,
+          "homeMoneyline": 114
+        },
+        "date": "2026-12-27T20:00Z"
+      },
+      {
+        "away": {
+          "team": "New York Rangers",
+          "abbr": "NYR",
+          "score": 4
+        },
+        "home": {
+          "team": "St. Louis Blues",
+          "abbr": "STL",
+          "score": 2
+        },
+        "shortName": "NYR @ STL",
+        "name": "New York Rangers at St. Louis Blues",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "STL -135",
+          "overUnder": 6.5,
+          "awayMoneyline": 114,
+          "homeMoneyline": -135
+        },
+        "date": "2026-12-27T22:00Z"
+      },
+      {
+        "away": {
+          "team": "Edmonton Oilers",
+          "abbr": "EDM",
+          "score": 4
+        },
+        "home": {
+          "team": "Columbus Blue Jackets",
+          "abbr": "CBJ",
+          "score": 3
+        },
+        "shortName": "EDM @ CBJ",
+        "name": "Edmonton Oilers at Columbus Blue Jackets",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "EDM -175",
+          "overUnder": 6.5,
+          "awayMoneyline": -175,
+          "homeMoneyline": 145
+        },
+        "date": "2026-12-27T23:00Z"
+      },
+      {
+        "away": {
+          "team": "Dallas Stars",
+          "abbr": "DAL",
+          "score": 2
+        },
+        "home": {
+          "team": "Montreal Canadiens",
+          "abbr": "MTL",
+          "score": 3
+        },
+        "shortName": "DAL @ MTL",
+        "name": "Dallas Stars at Montreal Canadiens",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "DAL -135",
+          "overUnder": 5.5,
+          "awayMoneyline": -135,
+          "homeMoneyline": 114
+        },
+        "date": "2026-12-28T00:00Z"
+      },
+      {
+        "away": {
+          "team": "Boston Bruins",
+          "abbr": "BOS",
+          "score": 4
+        },
+        "home": {
+          "team": "New Jersey Devils",
+          "abbr": "NJ",
+          "score": 1
+        },
+        "shortName": "BOS @ NJ",
+        "name": "Boston Bruins at New Jersey Devils",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "NJ -198",
+          "overUnder": 6.5,
+          "awayMoneyline": 164,
+          "homeMoneyline": -198
+        },
+        "date": "2026-12-28T00:00Z"
+      },
+      {
+        "away": {
+          "team": "Ottawa Senators",
+          "abbr": "OTT",
+          "score": 1
+        },
+        "home": {
+          "team": "New York Islanders",
+          "abbr": "NYI",
+          "score": 2
+        },
+        "shortName": "OTT @ NYI",
+        "name": "Ottawa Senators at New York Islanders",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "OTT -198",
+          "overUnder": 5.5,
+          "awayMoneyline": -198,
+          "homeMoneyline": 164
+        },
+        "date": "2026-12-28T00:00Z"
+      },
+      {
+        "away": {
+          "team": "Colorado Avalanche",
+          "abbr": "COL",
+          "score": 3
+        },
+        "home": {
+          "team": "Anaheim Ducks",
+          "abbr": "ANA",
+          "score": 4
+        },
+        "shortName": "COL @ ANA",
+        "name": "Colorado Avalanche at Anaheim Ducks",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "COL -192",
+          "overUnder": 6.5,
+          "awayMoneyline": -192,
+          "homeMoneyline": 160
+        },
+        "date": "2026-12-28T01:00Z"
       }
     ],
     "NBA": [
@@ -2449,6 +2977,468 @@
           "homeMoneyline": 319
         },
         "date": "2026-12-27T03:30Z"
+      },
+      {
+        "away": {
+          "team": "Philadelphia 76ers",
+          "abbr": "PHI",
+          "score": 96
+        },
+        "home": {
+          "team": "Charlotte Hornets",
+          "abbr": "CHA",
+          "score": 107
+        },
+        "shortName": "PHI @ CHA",
+        "name": "Philadelphia 76ers at Charlotte Hornets",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "PHI -1.5",
+          "overUnder": 212.5,
+          "awayMoneyline": -124,
+          "homeMoneyline": 104
+        },
+        "date": "2026-12-22T00:00Z"
+      },
+      {
+        "away": {
+          "team": "New York Knicks",
+          "abbr": "NY",
+          "score": 100
+        },
+        "home": {
+          "team": "Cleveland Cavaliers",
+          "abbr": "CLE",
+          "score": 107
+        },
+        "shortName": "NY @ CLE",
+        "name": "New York Knicks at Cleveland Cavaliers",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "CLE -2.5",
+          "overUnder": 220.5,
+          "awayMoneyline": 118,
+          "homeMoneyline": -140
+        },
+        "date": "2026-12-22T00:00Z"
+      },
+      {
+        "away": {
+          "team": "Sacramento Kings",
+          "abbr": "SAC",
+          "score": 103
+        },
+        "home": {
+          "team": "Orlando Magic",
+          "abbr": "ORL",
+          "score": 136
+        },
+        "shortName": "SAC @ ORL",
+        "name": "Sacramento Kings at Orlando Magic",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "ORL -11.5",
+          "overUnder": 219.5,
+          "awayMoneyline": 394,
+          "homeMoneyline": -518
+        },
+        "date": "2026-12-22T00:00Z"
+      },
+      {
+        "away": {
+          "team": "Portland Trail Blazers",
+          "abbr": "POR",
+          "score": 95
+        },
+        "home": {
+          "team": "Brooklyn Nets",
+          "abbr": "BKN",
+          "score": 112
+        },
+        "shortName": "POR @ BKN",
+        "name": "Portland Trail Blazers at Brooklyn Nets",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "POR -9.5",
+          "overUnder": 221.5,
+          "awayMoneyline": -355,
+          "homeMoneyline": 284
+        },
+        "date": "2026-12-22T00:30Z"
+      },
+      {
+        "away": {
+          "team": "Chicago Bulls",
+          "abbr": "CHI",
+          "score": 122
+        },
+        "home": {
+          "team": "Miami Heat",
+          "abbr": "MIA",
+          "score": 128
+        },
+        "shortName": "CHI @ MIA",
+        "name": "Chicago Bulls at Miami Heat",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "MIA -7.5",
+          "overUnder": 234.5,
+          "awayMoneyline": 230,
+          "homeMoneyline": -281
+        },
+        "date": "2026-12-22T00:30Z"
+      },
+      {
+        "away": {
+          "team": "Phoenix Suns",
+          "abbr": "PHX",
+          "score": 119
+        },
+        "home": {
+          "team": "Minnesota Timberwolves",
+          "abbr": "MIN",
+          "score": 113
+        },
+        "shortName": "PHX @ MIN",
+        "name": "Phoenix Suns at Minnesota Timberwolves",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "MIN -8.5",
+          "overUnder": 219.5,
+          "awayMoneyline": 251,
+          "homeMoneyline": -310
+        },
+        "date": "2026-12-22T01:00Z"
+      },
+      {
+        "away": {
+          "team": "Memphis Grizzlies",
+          "abbr": "MEM",
+          "score": 102
+        },
+        "home": {
+          "team": "New Orleans Pelicans",
+          "abbr": "NO",
+          "score": 90
+        },
+        "shortName": "MEM @ NO",
+        "name": "Memphis Grizzlies at New Orleans Pelicans",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "MEM -3.5",
+          "overUnder": 230.5,
+          "awayMoneyline": -169,
+          "homeMoneyline": 142
+        },
+        "date": "2026-12-22T01:00Z"
+      },
+      {
+        "away": {
+          "team": "Milwaukee Bucks",
+          "abbr": "MIL",
+          "score": 103
+        },
+        "home": {
+          "team": "San Antonio Spurs",
+          "abbr": "SA",
+          "score": 118
+        },
+        "shortName": "MIL @ SA",
+        "name": "Milwaukee Bucks at San Antonio Spurs",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "SA -12.5",
+          "overUnder": 223.5,
+          "awayMoneyline": 443,
+          "homeMoneyline": -597
+        },
+        "date": "2026-12-22T01:00Z"
+      },
+      {
+        "away": {
+          "team": "Indiana Pacers",
+          "abbr": "IND",
+          "score": 108
+        },
+        "home": {
+          "team": "Los Angeles Lakers",
+          "abbr": "LAL",
+          "score": 109
+        },
+        "shortName": "IND @ LAL",
+        "name": "Indiana Pacers at Los Angeles Lakers",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "LAL -10.5",
+          "overUnder": 232.5,
+          "awayMoneyline": 319,
+          "homeMoneyline": -406
+        },
+        "date": "2026-12-22T03:00Z"
+      },
+      {
+        "away": {
+          "team": "Oklahoma City Thunder",
+          "abbr": "OKC",
+          "score": 119
+        },
+        "home": {
+          "team": "Houston Rockets",
+          "abbr": "HOU",
+          "score": 102
+        },
+        "shortName": "OKC @ HOU",
+        "name": "Oklahoma City Thunder at Houston Rockets",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "HOU -17.5",
+          "overUnder": 219.5,
+          "awayMoneyline": 840,
+          "homeMoneyline": -1440
+        },
+        "date": "2026-12-27T20:30Z"
+      },
+      {
+        "away": {
+          "team": "Washington Wizards",
+          "abbr": "WSH",
+          "score": 104
+        },
+        "home": {
+          "team": "Cleveland Cavaliers",
+          "abbr": "CLE",
+          "score": 123
+        },
+        "shortName": "WSH @ CLE",
+        "name": "Washington Wizards at Cleveland Cavaliers",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "CLE -10.5",
+          "overUnder": 228.5,
+          "awayMoneyline": 313,
+          "homeMoneyline": -397
+        },
+        "date": "2026-12-27T23:00Z"
+      },
+      {
+        "away": {
+          "team": "Charlotte Hornets",
+          "abbr": "CHA",
+          "score": 129
+        },
+        "home": {
+          "team": "Miami Heat",
+          "abbr": "MIA",
+          "score": 123
+        },
+        "shortName": "CHA @ MIA",
+        "name": "Charlotte Hornets at Miami Heat",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "MIA -10.5",
+          "overUnder": 216.5,
+          "awayMoneyline": 342,
+          "homeMoneyline": -439
+        },
+        "date": "2026-12-27T23:00Z"
+      },
+      {
+        "away": {
+          "team": "Brooklyn Nets",
+          "abbr": "BKN",
+          "score": 106
+        },
+        "home": {
+          "team": "New York Knicks",
+          "abbr": "NY",
+          "score": 115
+        },
+        "shortName": "BKN @ NY",
+        "name": "Brooklyn Nets at New York Knicks",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "NY -11.5",
+          "overUnder": 212.5,
+          "awayMoneyline": 351,
+          "homeMoneyline": -453
+        },
+        "date": "2026-12-27T23:00Z"
+      },
+      {
+        "away": {
+          "team": "Milwaukee Bucks",
+          "abbr": "MIL",
+          "score": 92
+        },
+        "home": {
+          "team": "Orlando Magic",
+          "abbr": "ORL",
+          "score": 113
+        },
+        "shortName": "MIL @ ORL",
+        "name": "Milwaukee Bucks at Orlando Magic",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "ORL -8.5",
+          "overUnder": 222.5,
+          "awayMoneyline": 270,
+          "homeMoneyline": -336
+        },
+        "date": "2026-12-27T23:00Z"
+      },
+      {
+        "away": {
+          "team": "Utah Jazz",
+          "abbr": "UTAH",
+          "score": 122
+        },
+        "home": {
+          "team": "Sacramento Kings",
+          "abbr": "SAC",
+          "score": 117
+        },
+        "shortName": "UTAH @ SAC",
+        "name": "Utah Jazz at Sacramento Kings",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "UTAH -3.5",
+          "overUnder": 234.5,
+          "awayMoneyline": -153,
+          "homeMoneyline": 129
+        },
+        "date": "2026-12-27T23:00Z"
+      },
+      {
+        "away": {
+          "team": "Portland Trail Blazers",
+          "abbr": "POR",
+          "score": 97
+        },
+        "home": {
+          "team": "Detroit Pistons",
+          "abbr": "DET",
+          "score": 104
+        },
+        "shortName": "POR @ DET",
+        "name": "Portland Trail Blazers at Detroit Pistons",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "DET -1.5",
+          "overUnder": 219.5,
+          "awayMoneyline": 105,
+          "homeMoneyline": -124
+        },
+        "date": "2026-12-28T00:00Z"
+      },
+      {
+        "away": {
+          "team": "Atlanta Hawks",
+          "abbr": "ATL",
+          "score": 96
+        },
+        "home": {
+          "team": "San Antonio Spurs",
+          "abbr": "SA",
+          "score": 132
+        },
+        "shortName": "ATL @ SA",
+        "name": "Atlanta Hawks at San Antonio Spurs",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "SA -5.5",
+          "overUnder": 218.5,
+          "awayMoneyline": 160,
+          "homeMoneyline": -191
+        },
+        "date": "2026-12-28T00:00Z"
+      },
+      {
+        "away": {
+          "team": "Indiana Pacers",
+          "abbr": "IND",
+          "score": 102
+        },
+        "home": {
+          "team": "Denver Nuggets",
+          "abbr": "DEN",
+          "score": 125
+        },
+        "shortName": "IND @ DEN",
+        "name": "Indiana Pacers at Denver Nuggets",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "DEN -12.5",
+          "overUnder": 231.5,
+          "awayMoneyline": 408,
+          "homeMoneyline": -541
+        },
+        "date": "2026-12-28T01:00Z"
+      },
+      {
+        "away": {
+          "team": "Minnesota Timberwolves",
+          "abbr": "MIN",
+          "score": 104
+        },
+        "home": {
+          "team": "Golden State Warriors",
+          "abbr": "GS",
+          "score": 105
+        },
+        "shortName": "MIN @ GS",
+        "name": "Minnesota Timberwolves at Golden State Warriors",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "GS -1.5",
+          "overUnder": 229.5,
+          "awayMoneyline": -104,
+          "homeMoneyline": -113
+        },
+        "date": "2026-12-28T01:30Z"
+      },
+      {
+        "away": {
+          "team": "Philadelphia 76ers",
+          "abbr": "PHI",
+          "score": 119
+        },
+        "home": {
+          "team": "LA Clippers",
+          "abbr": "LAC",
+          "score": 117
+        },
+        "shortName": "PHI @ LAC",
+        "name": "Philadelphia 76ers at LA Clippers",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "PHI -11.5",
+          "overUnder": 221.5,
+          "awayMoneyline": -499,
+          "homeMoneyline": 381
+        },
+        "date": "2026-12-28T02:00Z"
+      },
+      {
+        "away": {
+          "team": "Memphis Grizzlies",
+          "abbr": "MEM",
+          "score": 98
+        },
+        "home": {
+          "team": "Los Angeles Lakers",
+          "abbr": "LAL",
+          "score": 110
+        },
+        "shortName": "MEM @ LAL",
+        "name": "Memphis Grizzlies at Los Angeles Lakers",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "LAL -1.5",
+          "overUnder": 223.5,
+          "awayMoneyline": 105,
+          "homeMoneyline": -124
+        },
+        "date": "2026-12-28T02:00Z"
       }
     ]
   },
