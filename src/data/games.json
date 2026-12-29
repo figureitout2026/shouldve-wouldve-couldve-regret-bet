@@ -1,1 +1,2621 @@
-PLACEHOLDER_CONTENT
+{
+  "finished_yesterday": {
+    "NFL": [
+      {
+        "away": {
+          "team": "New York Giants",
+          "abbr": "NYG",
+          "score": 10
+        },
+        "home": {
+          "team": "Detroit Lions",
+          "abbr": "DET",
+          "score": 17
+        },
+        "shortName": "NYG @ DET",
+        "name": "New York Giants at Detroit Lions",
+        "status": "Final",
+        "date": "2026-12-29T01:15Z",
+        "closing_odds": {
+          "spread_details": "DET -7.5",
+          "overUnder": 50.5,
+          "awayMoneyline": 289,
+          "homeMoneyline": -361
+        }
+      }
+    ],
+    "CollegeFootball": [
+      {
+        "away": {
+          "team": "Duke Blue Devils",
+          "abbr": "DUKE",
+          "score": 14
+        },
+        "home": {
+          "team": "Arizona Wildcats",
+          "abbr": "ARIZ",
+          "score": 24
+        },
+        "shortName": "DUKE VS ARIZ",
+        "name": "Duke Blue Devils at Arizona Wildcats",
+        "status": "Final",
+        "date": "2026-12-28T22:00Z",
+        "closing_odds": {
+          "spread_details": "ARIZ -12.5",
+          "overUnder": 50.5,
+          "awayMoneyline": 380,
+          "homeMoneyline": -500
+        }
+      },
+      {
+        "away": {
+          "team": "Army Black Knights",
+          "abbr": "ARMY",
+          "score": 34
+        },
+        "home": {
+          "team": "Virginia Tech Hokies",
+          "abbr": "VT",
+          "score": 18
+        },
+        "shortName": "ARMY VS VT",
+        "name": "Army Black Knights at Virginia Tech Hokies",
+        "status": "Final",
+        "date": "2026-12-28T19:00Z",
+        "closing_odds": {
+          "spread_details": "ARMY -3.5",
+          "overUnder": 38.5,
+          "awayMoneyline": -185,
+          "homeMoneyline": 154
+        }
+      }
+    ],
+    "MLB": [],
+    "NHL": [
+      {
+        "away": {
+          "team": "Vegas Golden Knights",
+          "abbr": "VGK",
+          "score": 3
+        },
+        "home": {
+          "team": "Minnesota Wild",
+          "abbr": "MIN",
+          "score": 4
+        },
+        "shortName": "VGK @ MIN",
+        "name": "Vegas Golden Knights at Minnesota Wild",
+        "status": "Final",
+        "date": "2026-12-28T19:00Z",
+        "closing_odds": {
+          "spread_details": "MIN -155",
+          "overUnder": 6.5,
+          "awayMoneyline": 130,
+          "homeMoneyline": -155
+        }
+      },
+      {
+        "away": {
+          "team": "Detroit Red Wings",
+          "abbr": "DET",
+          "score": 6
+        },
+        "home": {
+          "team": "Buffalo Sabres",
+          "abbr": "BUF",
+          "score": 2
+        },
+        "shortName": "DET @ BUF",
+        "name": "Detroit Red Wings at Buffalo Sabres",
+        "status": "Final",
+        "date": "2026-12-29T00:00Z",
+        "closing_odds": {
+          "spread_details": "BUF -125",
+          "overUnder": 6.5,
+          "awayMoneyline": 105,
+          "homeMoneyline": -125
+        }
+      },
+      {
+        "away": {
+          "team": "Nashville Predators",
+          "abbr": "NSH",
+          "score": 2
+        },
+        "home": {
+          "team": "Florida Panthers",
+          "abbr": "FLA",
+          "score": 3
+        },
+        "shortName": "NSH @ FLA",
+        "name": "Nashville Predators at Florida Panthers",
+        "status": "Final",
+        "date": "2026-12-29T00:00Z",
+        "closing_odds": {
+          "spread_details": "FLA -166",
+          "overUnder": 6.5,
+          "awayMoneyline": 140,
+          "homeMoneyline": -166
+        }
+      },
+      {
+        "away": {
+          "team": "Edmonton Oilers",
+          "abbr": "EDM",
+          "score": 2
+        },
+        "home": {
+          "team": "Washington Capitals",
+          "abbr": "WSH",
+          "score": 4
+        },
+        "shortName": "EDM @ WSH",
+        "name": "Edmonton Oilers at Washington Capitals",
+        "status": "Final",
+        "date": "2026-12-29T00:00Z",
+        "closing_odds": {
+          "spread_details": "WSH -170",
+          "overUnder": 6.5,
+          "awayMoneyline": 142,
+          "homeMoneyline": -170
+        }
+      },
+      {
+        "away": {
+          "team": "Tampa Bay Lightning",
+          "abbr": "TB",
+          "score": 2
+        },
+        "home": {
+          "team": "Carolina Hurricanes",
+          "abbr": "CAR",
+          "score": 6
+        },
+        "shortName": "TB @ CAR",
+        "name": "Tampa Bay Lightning at Carolina Hurricanes",
+        "status": "Final",
+        "date": "2026-12-29T00:00Z",
+        "closing_odds": {
+          "spread_details": "CAR -250",
+          "overUnder": 6.5,
+          "awayMoneyline": 205,
+          "homeMoneyline": -250
+        }
+      },
+      {
+        "away": {
+          "team": "San Jose Sharks",
+          "abbr": "SJ",
+          "score": 5
+        },
+        "home": {
+          "team": "Winnipeg Jets",
+          "abbr": "WPG",
+          "score": 0
+        },
+        "shortName": "SJ @ WPG",
+        "name": "San Jose Sharks at Winnipeg Jets",
+        "status": "Final",
+        "date": "2026-12-29T01:00Z",
+        "closing_odds": {
+          "spread_details": "WPG -142",
+          "overUnder": 6.5,
+          "awayMoneyline": 120,
+          "homeMoneyline": -142
+        }
+      },
+      {
+        "away": {
+          "team": "Los Angeles Kings",
+          "abbr": "LA",
+          "score": 3
+        },
+        "home": {
+          "team": "Vancouver Canucks",
+          "abbr": "VAN",
+          "score": 2
+        },
+        "shortName": "LA @ VAN",
+        "name": "Los Angeles Kings at Vancouver Canucks",
+        "status": "Final",
+        "date": "2026-12-29T02:30Z",
+        "closing_odds": {
+          "spread_details": "LA -238",
+          "overUnder": 6.5,
+          "awayMoneyline": -238,
+          "homeMoneyline": 195
+        }
+      }
+    ],
+    "NBA": [
+      {
+        "away": {
+          "team": "New Orleans Pelicans",
+          "abbr": "NO",
+          "score": 95
+        },
+        "home": {
+          "team": "Toronto Raptors",
+          "abbr": "TOR",
+          "score": 108
+        },
+        "shortName": "NO @ TOR",
+        "name": "New Orleans Pelicans at Toronto Raptors",
+        "status": "Final",
+        "date": "2026-12-29T00:30Z",
+        "closing_odds": {
+          "spread_details": "TOR -4.5",
+          "overUnder": 223.5,
+          "awayMoneyline": 150,
+          "homeMoneyline": -179
+        }
+      },
+      {
+        "away": {
+          "team": "Cleveland Cavaliers",
+          "abbr": "CLE",
+          "score": 120
+        },
+        "home": {
+          "team": "Boston Celtics",
+          "abbr": "BOS",
+          "score": 134
+        },
+        "shortName": "CLE @ BOS",
+        "name": "Cleveland Cavaliers at Boston Celtics",
+        "status": "Final",
+        "date": "2026-12-29T01:00Z",
+        "closing_odds": {
+          "spread_details": "BOS -10.5",
+          "overUnder": 221.5,
+          "awayMoneyline": 311,
+          "homeMoneyline": -394
+        }
+      },
+      {
+        "away": {
+          "team": "Golden State Warriors",
+          "abbr": "GS",
+          "score": 107
+        },
+        "home": {
+          "team": "Phoenix Suns",
+          "abbr": "PHX",
+          "score": 110
+        },
+        "shortName": "GS @ PHX",
+        "name": "Golden State Warriors at Phoenix Suns",
+        "status": "Final",
+        "date": "2026-12-29T02:00Z",
+        "closing_odds": {
+          "spread_details": "PHX -8.5",
+          "overUnder": 219.5,
+          "awayMoneyline": 263,
+          "homeMoneyline": -326
+        }
+      },
+      {
+        "away": {
+          "team": "Minnesota Timberwolves",
+          "abbr": "MIN",
+          "score": 113
+        },
+        "home": {
+          "team": "Denver Nuggets",
+          "abbr": "DEN",
+          "score": 101
+        },
+        "shortName": "MIN @ DEN",
+        "name": "Minnesota Timberwolves at Denver Nuggets",
+        "status": "Final",
+        "date": "2026-12-29T03:30Z",
+        "closing_odds": {
+          "spread_details": "DEN -6.5",
+          "overUnder": 229.5,
+          "awayMoneyline": 206,
+          "homeMoneyline": -250
+        }
+      }
+    ]
+  },
+  "upcoming": {
+    "NFL": [
+      {
+        "away": {
+          "team": "Baltimore Ravens",
+          "abbr": "BAL"
+        },
+        "home": {
+          "team": "Cincinnati Bengals",
+          "abbr": "CIN"
+        },
+        "shortName": "BAL @ CIN",
+        "name": "Baltimore Ravens at Cincinnati Bengals",
+        "status": "Scheduled",
+        "date": "2027-01-01T01:15Z",
+        "odds": {
+          "spread_details": "CIN -8.5",
+          "overUnder": 51.5
+        }
+      },
+      {
+        "away": {
+          "team": "Washington Commanders",
+          "abbr": "WSH"
+        },
+        "home": {
+          "team": "Jacksonville Jaguars",
+          "abbr": "JAX"
+        },
+        "shortName": "WSH @ JAX",
+        "name": "Washington Commanders at Jacksonville Jaguars",
+        "status": "Scheduled",
+        "date": "2027-01-02T21:30Z",
+        "odds": {
+          "spread_details": "JAX -6.5",
+          "overUnder": 45.5
+        }
+      },
+      {
+        "away": {
+          "team": "Kansas City Chiefs",
+          "abbr": "KC"
+        },
+        "home": {
+          "team": "Los Angeles Chargers",
+          "abbr": "LAC"
+        },
+        "shortName": "KC @ LAC",
+        "name": "Kansas City Chiefs at Los Angeles Chargers",
+        "status": "Scheduled",
+        "date": "2027-01-03T01:00Z",
+        "odds": {
+          "spread_details": "KC -7",
+          "overUnder": 43.5
+        }
+      },
+      {
+        "away": {
+          "team": "New Orleans Saints",
+          "abbr": "NO"
+        },
+        "home": {
+          "team": "Atlanta Falcons",
+          "abbr": "ATL"
+        },
+        "shortName": "NO @ ATL",
+        "name": "New Orleans Saints at Atlanta Falcons",
+        "status": "Scheduled",
+        "date": "2027-01-03T18:00Z",
+        "odds": {
+          "spread_details": "NO -3",
+          "overUnder": 44.5
+        }
+      },
+      {
+        "away": {
+          "team": "Indianapolis Colts",
+          "abbr": "IND"
+        },
+        "home": {
+          "team": "Cleveland Browns",
+          "abbr": "CLE"
+        },
+        "shortName": "IND @ CLE",
+        "name": "Indianapolis Colts at Cleveland Browns",
+        "status": "Scheduled",
+        "date": "2027-01-03T18:00Z",
+        "odds": {
+          "spread_details": "CLE -4.5",
+          "overUnder": 40.5
+        }
+      },
+      {
+        "away": {
+          "team": "New York Giants",
+          "abbr": "NYG"
+        },
+        "home": {
+          "team": "Dallas Cowboys",
+          "abbr": "DAL"
+        },
+        "shortName": "NYG @ DAL",
+        "name": "New York Giants at Dallas Cowboys",
+        "status": "Scheduled",
+        "date": "2027-01-03T18:00Z",
+        "odds": {
+          "spread_details": "DAL -3",
+          "overUnder": 53.5
+        }
+      },
+      {
+        "away": {
+          "team": "Pittsburgh Steelers",
+          "abbr": "PIT"
+        },
+        "home": {
+          "team": "Tennessee Titans",
+          "abbr": "TEN"
+        },
+        "shortName": "PIT @ TEN",
+        "name": "Pittsburgh Steelers at Tennessee Titans",
+        "status": "Scheduled",
+        "date": "2027-01-03T18:00Z",
+        "odds": {
+          "spread_details": "PIT -1.5",
+          "overUnder": 37.5
+        }
+      },
+      {
+        "away": {
+          "team": "Buffalo Bills",
+          "abbr": "BUF"
+        },
+        "home": {
+          "team": "Miami Dolphins",
+          "abbr": "MIA"
+        },
+        "shortName": "BUF @ MIA",
+        "name": "Buffalo Bills at Miami Dolphins",
+        "status": "Scheduled",
+        "date": "2027-01-03T18:00Z",
+        "odds": {
+          "spread_details": "BUF -17.5",
+          "overUnder": 43.5
+        }
+      },
+      {
+        "away": {
+          "team": "Minnesota Vikings",
+          "abbr": "MIN"
+        },
+        "home": {
+          "team": "New York Jets",
+          "abbr": "NYJ"
+        },
+        "shortName": "MIN @ NYJ",
+        "name": "Minnesota Vikings at New York Jets",
+        "status": "Scheduled",
+        "date": "2027-01-03T18:00Z",
+        "odds": {
+          "spread_details": "MIN -4.5",
+          "overUnder": 37.5
+        }
+      },
+      {
+        "away": {
+          "team": "Los Angeles Rams",
+          "abbr": "LAR"
+        },
+        "home": {
+          "team": "Tampa Bay Buccaneers",
+          "abbr": "TB"
+        },
+        "shortName": "LAR @ TB",
+        "name": "Los Angeles Rams at Tampa Bay Buccaneers",
+        "status": "Scheduled",
+        "date": "2027-01-03T18:00Z",
+        "odds": {
+          "spread_details": "LAR -3.5",
+          "overUnder": 40.5
+        }
+      },
+      {
+        "away": {
+          "team": "Seattle Seahawks",
+          "abbr": "SEA"
+        },
+        "home": {
+          "team": "Carolina Panthers",
+          "abbr": "CAR"
+        },
+        "shortName": "SEA @ CAR",
+        "name": "Seattle Seahawks at Carolina Panthers",
+        "status": "Scheduled",
+        "date": "2027-01-03T18:00Z",
+        "odds": {
+          "spread_details": "SEA -3",
+          "overUnder": 45.5
+        }
+      },
+      {
+        "away": {
+          "team": "Las Vegas Raiders",
+          "abbr": "LV"
+        },
+        "home": {
+          "team": "Arizona Cardinals",
+          "abbr": "ARI"
+        },
+        "shortName": "LV @ ARI",
+        "name": "Las Vegas Raiders at Arizona Cardinals",
+        "status": "Scheduled",
+        "date": "2027-01-03T21:05Z",
+        "odds": {
+          "spread_details": "LV -5.5",
+          "overUnder": 46.5
+        }
+      },
+      {
+        "away": {
+          "team": "Detroit Lions",
+          "abbr": "DET"
+        },
+        "home": {
+          "team": "Chicago Bears",
+          "abbr": "CHI"
+        },
+        "shortName": "DET @ CHI",
+        "name": "Detroit Lions at Chicago Bears",
+        "status": "Scheduled",
+        "date": "2027-01-03T21:25Z",
+        "odds": {
+          "spread_details": "CHI -4.5",
+          "overUnder": 50.5
+        }
+      },
+      {
+        "away": {
+          "team": "Philadelphia Eagles",
+          "abbr": "PHI"
+        },
+        "home": {
+          "team": "San Francisco 49ers",
+          "abbr": "SF"
+        },
+        "shortName": "PHI @ SF",
+        "name": "Philadelphia Eagles at San Francisco 49ers",
+        "status": "Scheduled",
+        "date": "2027-01-03T21:25Z",
+        "odds": {
+          "spread_details": "SF -17.5",
+          "overUnder": 40.5
+        }
+      },
+      {
+        "away": {
+          "team": "Denver Broncos",
+          "abbr": "DEN"
+        },
+        "home": {
+          "team": "New England Patriots",
+          "abbr": "NE"
+        },
+        "shortName": "DEN @ NE",
+        "name": "Denver Broncos at New England Patriots",
+        "status": "Scheduled",
+        "date": "2027-01-04T01:20Z",
+        "odds": {
+          "spread_details": "DEN -3",
+          "overUnder": 38.5
+        }
+      },
+      {
+        "away": {
+          "team": "Houston Texans",
+          "abbr": "HOU"
+        },
+        "home": {
+          "team": "Green Bay Packers",
+          "abbr": "GB"
+        },
+        "shortName": "HOU @ GB",
+        "name": "Houston Texans at Green Bay Packers",
+        "status": "Scheduled",
+        "date": "2027-01-05T01:15Z",
+        "odds": {
+          "spread_details": "GB -3.5",
+          "overUnder": 42.5
+        }
+      }
+    ],
+    "CollegeFootball": [
+      {
+        "away": {
+          "team": "East Carolina Pirates",
+          "abbr": "ECU"
+        },
+        "home": {
+          "team": "South Carolina Gamecocks",
+          "abbr": "SC"
+        },
+        "shortName": "ECU VS SC",
+        "name": "East Carolina Pirates at South Carolina Gamecocks",
+        "status": "Scheduled",
+        "date": "2026-12-29T19:00Z",
+        "odds": {
+          "spread_details": "SC -14",
+          "overUnder": 47.5
+        }
+      },
+      {
+        "away": {
+          "team": "Oklahoma State Cowboys",
+          "abbr": "OKST"
+        },
+        "home": {
+          "team": "Clemson Tigers",
+          "abbr": "CLEM"
+        },
+        "shortName": "OKST VS CLEM",
+        "name": "Oklahoma State Cowboys at Clemson Tigers",
+        "status": "Scheduled",
+        "date": "2026-12-29T22:30Z",
+        "odds": {
+          "spread_details": "CLEM -3",
+          "overUnder": 50.5
+        }
+      },
+      {
+        "away": {
+          "team": "Houston Cougars",
+          "abbr": "HOU"
+        },
+        "home": {
+          "team": "Oregon Ducks",
+          "abbr": "ORE"
+        },
+        "shortName": "HOU VS ORE",
+        "name": "Houston Cougars at Oregon Ducks",
+        "status": "Scheduled",
+        "date": "2026-12-30T02:00Z",
+        "odds": {
+          "spread_details": "ORE -4.5",
+          "overUnder": 60.5
+        }
+      },
+      {
+        "away": {
+          "team": "Louisville Cardinals",
+          "abbr": "LOU"
+        },
+        "home": {
+          "team": "Auburn Tigers",
+          "abbr": "AUB"
+        },
+        "shortName": "LOU VS AUB",
+        "name": "Louisville Cardinals at Auburn Tigers",
+        "status": "Scheduled",
+        "date": "2026-12-30T16:30Z",
+        "odds": {
+          "spread_details": "AUB -14",
+          "overUnder": 49.5
+        }
+      },
+      {
+        "away": {
+          "team": "Penn State Nittany Lions",
+          "abbr": "PSU"
+        },
+        "home": {
+          "team": "Kentucky Wildcats",
+          "abbr": "UK"
+        },
+        "shortName": "PSU VS UK",
+        "name": "Penn State Nittany Lions at Kentucky Wildcats",
+        "status": "Scheduled",
+        "date": "2026-12-30T20:00Z",
+        "odds": {
+          "spread_details": "UK -6",
+          "overUnder": 44.5
+        }
+      },
+      {
+        "away": {
+          "team": "Miami Hurricanes",
+          "abbr": "MIA"
+        },
+        "home": {
+          "team": "Utah Utes",
+          "abbr": "UTAH"
+        },
+        "shortName": "MIA VS UTAH",
+        "name": "Miami Hurricanes at Utah Utes",
+        "status": "Scheduled",
+        "date": "2026-12-31T00:30Z",
+        "odds": {
+          "spread_details": "UTAH -1.5",
+          "overUnder": 60.5
+        }
+      },
+      {
+        "away": {
+          "team": "Florida Gators",
+          "abbr": "FLA"
+        },
+        "home": {
+          "team": "Nebraska Cornhuskers",
+          "abbr": "NEB"
+        },
+        "shortName": "FLA VS NEB",
+        "name": "Florida Gators at Nebraska Cornhuskers",
+        "status": "Scheduled",
+        "date": "2026-12-31T17:00Z",
+        "odds": {
+          "spread_details": "FLA -2.5",
+          "overUnder": 47.5
+        }
+      },
+      {
+        "away": {
+          "team": "SMU Mustangs",
+          "abbr": "SMU"
+        },
+        "home": {
+          "team": "UCLA Bruins",
+          "abbr": "UCLA"
+        },
+        "shortName": "SMU VS UCLA",
+        "name": "SMU Mustangs at UCLA Bruins",
+        "status": "Scheduled",
+        "date": "2026-12-31T19:00Z",
+        "odds": {
+          "spread_details": "UCLA -7.5",
+          "overUnder": 48.5
+        }
+      },
+      {
+        "away": {
+          "team": "USC Trojans",
+          "abbr": "USC"
+        },
+        "home": {
+          "team": "Ole Miss Rebels",
+          "abbr": "MISS"
+        },
+        "shortName": "USC VS MISS",
+        "name": "USC Trojans at Ole Miss Rebels",
+        "status": "Scheduled",
+        "date": "2026-12-31T20:45Z",
+        "odds": {
+          "spread_details": "MISS -3.5",
+          "overUnder": 66.5
+        }
+      },
+      {
+        "away": {
+          "team": "Baylor Bears",
+          "abbr": "BAY"
+        },
+        "home": {
+          "team": "Missouri Tigers",
+          "abbr": "MIZ"
+        },
+        "shortName": "BAY VS MIZ",
+        "name": "Baylor Bears at Missouri Tigers",
+        "status": "Scheduled",
+        "date": "2027-01-01T00:30Z",
+        "odds": {
+          "spread_details": "MIZ -3",
+          "overUnder": 42.5
+        }
+      },
+      {
+        "away": {
+          "team": "Iowa Hawkeyes",
+          "abbr": "IOWA"
+        },
+        "home": {
+          "team": "Notre Dame Fighting Irish",
+          "abbr": "ND"
+        },
+        "shortName": "IOWA VS ND",
+        "name": "Iowa Hawkeyes at Notre Dame Fighting Irish",
+        "status": "Scheduled",
+        "date": "2027-01-01T17:00Z",
+        "odds": {
+          "spread_details": "ND -10",
+          "overUnder": 43.5
+        }
+      },
+      {
+        "away": {
+          "team": "BYU Cougars",
+          "abbr": "BYU"
+        },
+        "home": {
+          "team": "Georgia Bulldogs",
+          "abbr": "UGA"
+        },
+        "shortName": "BYU VS UGA",
+        "name": "BYU Cougars at Georgia Bulldogs",
+        "status": "Scheduled",
+        "date": "2027-01-01T21:00Z",
+        "odds": {
+          "spread_details": "UGA -17.5",
+          "overUnder": 49.5
+        }
+      },
+      {
+        "away": {
+          "team": "Texas Longhorns",
+          "abbr": "TEX"
+        },
+        "home": {
+          "team": "Wake Forest Demon Deacons",
+          "abbr": "WAKE"
+        },
+        "shortName": "TEX VS WAKE",
+        "name": "Texas Longhorns at Wake Forest Demon Deacons",
+        "status": "Scheduled",
+        "date": "2027-01-02T01:00Z",
+        "odds": {
+          "spread_details": "TEX -3.5",
+          "overUnder": 44.5
+        }
+      },
+      {
+        "away": {
+          "team": "Oklahoma Sooners",
+          "abbr": "OU"
+        },
+        "home": {
+          "team": "Wisconsin Badgers",
+          "abbr": "WIS"
+        },
+        "shortName": "OU VS WIS",
+        "name": "Oklahoma Sooners at Wisconsin Badgers",
+        "status": "Scheduled",
+        "date": "2027-01-02T17:00Z",
+        "odds": {
+          "spread_details": "OU -2.5",
+          "overUnder": 37.5
+        }
+      },
+      {
+        "away": {
+          "team": "Memphis Tigers",
+          "abbr": "MEM"
+        },
+        "home": {
+          "team": "Louisiana Tech Bulldogs",
+          "abbr": "LT"
+        },
+        "shortName": "MEM VS LT",
+        "name": "Memphis Tigers at Louisiana Tech Bulldogs",
+        "status": "Scheduled",
+        "date": "2027-01-02T20:30Z",
+        "odds": {
+          "spread_details": "MEM -10.5",
+          "overUnder": 55.5
+        }
+      },
+      {
+        "away": {
+          "team": "Ohio Bobcats",
+          "abbr": "OHIO"
+        },
+        "home": {
+          "team": "North Dakota State Bison",
+          "abbr": "NDSU"
+        },
+        "shortName": "OHIO VS NDSU",
+        "name": "Ohio Bobcats at North Dakota State Bison",
+        "status": "Scheduled",
+        "date": "2027-01-02T21:30Z",
+        "odds": {
+          "spread_details": "NDSU -10",
+          "overUnder": 44.5
+        }
+      },
+      {
+        "away": {
+          "team": "Iowa State Cyclones",
+          "abbr": "ISU"
+        },
+        "home": {
+          "team": "LSU Tigers",
+          "abbr": "LSU"
+        },
+        "shortName": "ISU VS LSU",
+        "name": "Iowa State Cyclones at LSU Tigers",
+        "status": "Scheduled",
+        "date": "2027-01-03T00:30Z",
+        "odds": {
+          "spread_details": "LSU -6.5",
+          "overUnder": 52.5
+        }
+      }
+    ],
+    "MLB": [],
+    "NHL": [
+      {
+        "away": {
+          "team": "Columbus Blue Jackets",
+          "abbr": "CBJ"
+        },
+        "home": {
+          "team": "Montreal Canadiens",
+          "abbr": "MTL"
+        },
+        "shortName": "CBJ @ MTL",
+        "name": "Columbus Blue Jackets at Montreal Canadiens",
+        "status": "Scheduled",
+        "date": "2026-12-30T00:00Z",
+        "odds": {
+          "spread_details": "MTL -148",
+          "overUnder": 5.5
+        }
+      },
+      {
+        "away": {
+          "team": "Dallas Stars",
+          "abbr": "DAL"
+        },
+        "home": {
+          "team": "Ottawa Senators",
+          "abbr": "OTT"
+        },
+        "shortName": "DAL @ OTT",
+        "name": "Dallas Stars at Ottawa Senators",
+        "status": "Scheduled",
+        "date": "2026-12-30T00:00Z",
+        "odds": {
+          "spread_details": "OTT -148",
+          "overUnder": 5.5
+        }
+      },
+      {
+        "away": {
+          "team": "Nashville Predators",
+          "abbr": "NSH"
+        },
+        "home": {
+          "team": "Tampa Bay Lightning",
+          "abbr": "TB"
+        },
+        "shortName": "NSH @ TB",
+        "name": "Nashville Predators at Tampa Bay Lightning",
+        "status": "Scheduled",
+        "date": "2026-12-30T00:00Z",
+        "odds": {
+          "spread_details": "TB -142",
+          "overUnder": 6.5
+        }
+      },
+      {
+        "away": {
+          "team": "Detroit Red Wings",
+          "abbr": "DET"
+        },
+        "home": {
+          "team": "New York Rangers",
+          "abbr": "NYR"
+        },
+        "shortName": "DET @ NYR",
+        "name": "Detroit Red Wings at New York Rangers",
+        "status": "Scheduled",
+        "date": "2026-12-30T00:00Z",
+        "odds": {
+          "spread_details": "NYR -155",
+          "overUnder": 5.5
+        }
+      },
+      {
+        "away": {
+          "team": "Carolina Hurricanes",
+          "abbr": "CAR"
+        },
+        "home": {
+          "team": "Pittsburgh Penguins",
+          "abbr": "PIT"
+        },
+        "shortName": "CAR @ PIT",
+        "name": "Carolina Hurricanes at Pittsburgh Penguins",
+        "status": "Scheduled",
+        "date": "2026-12-30T00:00Z",
+        "odds": {
+          "spread_details": "CAR -225",
+          "overUnder": 6.5
+        }
+      },
+      {
+        "away": {
+          "team": "Vegas Golden Knights",
+          "abbr": "VGK"
+        },
+        "home": {
+          "team": "Chicago Blackhawks",
+          "abbr": "CHI"
+        },
+        "shortName": "VGK @ CHI",
+        "name": "Vegas Golden Knights at Chicago Blackhawks",
+        "status": "Scheduled",
+        "date": "2026-12-30T01:00Z",
+        "odds": {
+          "spread_details": "VGK -180",
+          "overUnder": 6.5
+        }
+      },
+      {
+        "away": {
+          "team": "San Jose Sharks",
+          "abbr": "SJ"
+        },
+        "home": {
+          "team": "Calgary Flames",
+          "abbr": "CGY"
+        },
+        "shortName": "SJ @ CGY",
+        "name": "San Jose Sharks at Calgary Flames",
+        "status": "Scheduled",
+        "date": "2026-12-30T01:00Z",
+        "odds": {
+          "spread_details": "CGY -125",
+          "overUnder": 6.5
+        }
+      },
+      {
+        "away": {
+          "team": "St. Louis Blues",
+          "abbr": "STL"
+        },
+        "home": {
+          "team": "Colorado Avalanche",
+          "abbr": "COL"
+        },
+        "shortName": "STL @ COL",
+        "name": "St. Louis Blues at Colorado Avalanche",
+        "status": "Scheduled",
+        "date": "2026-12-30T02:00Z",
+        "odds": {
+          "spread_details": "COL -205",
+          "overUnder": 6.5
+        }
+      },
+      {
+        "away": {
+          "team": "New Jersey Devils",
+          "abbr": "NJ"
+        },
+        "home": {
+          "team": "Utah Mammoth",
+          "abbr": "UTA"
+        },
+        "shortName": "NJ @ UTA",
+        "name": "New Jersey Devils at Utah Mammoth",
+        "status": "Scheduled",
+        "date": "2026-12-30T02:00Z",
+        "odds": {
+          "spread_details": "NJ -115",
+          "overUnder": 6.5
+        }
+      },
+      {
+        "away": {
+          "team": "Philadelphia Flyers",
+          "abbr": "PHI"
+        },
+        "home": {
+          "team": "Seattle Kraken",
+          "abbr": "SEA"
+        },
+        "shortName": "PHI @ SEA",
+        "name": "Philadelphia Flyers at Seattle Kraken",
+        "status": "Scheduled",
+        "date": "2026-12-30T02:40Z",
+        "odds": {
+          "spread_details": "PHI -135",
+          "overUnder": 6.5
+        }
+      },
+      {
+        "away": {
+          "team": "Toronto Maple Leafs",
+          "abbr": "TOR"
+        },
+        "home": {
+          "team": "Anaheim Ducks",
+          "abbr": "ANA"
+        },
+        "shortName": "TOR @ ANA",
+        "name": "Toronto Maple Leafs at Anaheim Ducks",
+        "status": "Scheduled",
+        "date": "2026-12-30T03:00Z",
+        "odds": {
+          "spread_details": "ANA -112",
+          "overUnder": 6.5
+        }
+      },
+      {
+        "away": {
+          "team": "Washington Capitals",
+          "abbr": "WSH"
+        },
+        "home": {
+          "team": "New York Islanders",
+          "abbr": "NYI"
+        },
+        "shortName": "WSH @ NYI",
+        "name": "Washington Capitals at New York Islanders",
+        "status": "Scheduled",
+        "date": "2026-12-30T21:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Buffalo Sabres",
+          "abbr": "BUF"
+        },
+        "home": {
+          "team": "Florida Panthers",
+          "abbr": "FLA"
+        },
+        "shortName": "BUF @ FLA",
+        "name": "Buffalo Sabres at Florida Panthers",
+        "status": "Scheduled",
+        "date": "2026-12-31T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Edmonton Oilers",
+          "abbr": "EDM"
+        },
+        "home": {
+          "team": "Boston Bruins",
+          "abbr": "BOS"
+        },
+        "shortName": "EDM @ BOS",
+        "name": "Edmonton Oilers at Boston Bruins",
+        "status": "Scheduled",
+        "date": "2026-12-31T00:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Seattle Kraken",
+          "abbr": "SEA"
+        },
+        "home": {
+          "team": "Vancouver Canucks",
+          "abbr": "VAN"
+        },
+        "shortName": "SEA @ VAN",
+        "name": "Seattle Kraken at Vancouver Canucks",
+        "status": "Scheduled",
+        "date": "2026-12-31T02:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Toronto Maple Leafs",
+          "abbr": "TOR"
+        },
+        "home": {
+          "team": "Los Angeles Kings",
+          "abbr": "LA"
+        },
+        "shortName": "TOR @ LA",
+        "name": "Toronto Maple Leafs at Los Angeles Kings",
+        "status": "Scheduled",
+        "date": "2026-12-31T03:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Pittsburgh Penguins",
+          "abbr": "PIT"
+        },
+        "home": {
+          "team": "Ottawa Senators",
+          "abbr": "OTT"
+        },
+        "shortName": "PIT @ OTT",
+        "name": "Pittsburgh Penguins at Ottawa Senators",
+        "status": "Scheduled",
+        "date": "2026-12-31T19:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Carolina Hurricanes",
+          "abbr": "CAR"
+        },
+        "home": {
+          "team": "Detroit Red Wings",
+          "abbr": "DET"
+        },
+        "shortName": "CAR @ DET",
+        "name": "Carolina Hurricanes at Detroit Red Wings",
+        "status": "Scheduled",
+        "date": "2026-12-31T19:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Montreal Canadiens",
+          "abbr": "MTL"
+        },
+        "home": {
+          "team": "Tampa Bay Lightning",
+          "abbr": "TB"
+        },
+        "shortName": "MTL @ TB",
+        "name": "Montreal Canadiens at Tampa Bay Lightning",
+        "status": "Scheduled",
+        "date": "2026-12-31T19:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Washington Capitals",
+          "abbr": "WSH"
+        },
+        "home": {
+          "team": "Columbus Blue Jackets",
+          "abbr": "CBJ"
+        },
+        "shortName": "WSH @ CBJ",
+        "name": "Washington Capitals at Columbus Blue Jackets",
+        "status": "Scheduled",
+        "date": "2026-12-31T19:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "St. Louis Blues",
+          "abbr": "STL"
+        },
+        "home": {
+          "team": "Vegas Golden Knights",
+          "abbr": "VGK"
+        },
+        "shortName": "STL @ VGK",
+        "name": "St. Louis Blues at Vegas Golden Knights",
+        "status": "Scheduled",
+        "date": "2026-12-31T20:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Colorado Avalanche",
+          "abbr": "COL"
+        },
+        "home": {
+          "team": "Utah Mammoth",
+          "abbr": "UTA"
+        },
+        "shortName": "COL @ UTA",
+        "name": "Colorado Avalanche at Utah Mammoth",
+        "status": "Scheduled",
+        "date": "2026-12-31T23:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Winnipeg Jets",
+          "abbr": "WPG"
+        },
+        "home": {
+          "team": "Calgary Flames",
+          "abbr": "CGY"
+        },
+        "shortName": "WPG @ CGY",
+        "name": "Winnipeg Jets at Calgary Flames",
+        "status": "Scheduled",
+        "date": "2027-01-01T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "New York Rangers",
+          "abbr": "NYR"
+        },
+        "home": {
+          "team": "Dallas Stars",
+          "abbr": "DAL"
+        },
+        "shortName": "NYR @ DAL",
+        "name": "New York Rangers at Dallas Stars",
+        "status": "Scheduled",
+        "date": "2027-01-01T02:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Florida Panthers",
+          "abbr": "FLA"
+        },
+        "home": {
+          "team": "Nashville Predators",
+          "abbr": "NSH"
+        },
+        "shortName": "FLA @ NSH",
+        "name": "Florida Panthers at Nashville Predators",
+        "status": "Scheduled",
+        "date": "2027-01-01T19:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Boston Bruins",
+          "abbr": "BOS"
+        },
+        "home": {
+          "team": "Chicago Blackhawks",
+          "abbr": "CHI"
+        },
+        "shortName": "BOS @ CHI",
+        "name": "Boston Bruins at Chicago Blackhawks",
+        "status": "Scheduled",
+        "date": "2027-01-01T20:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "New Jersey Devils",
+          "abbr": "NJ"
+        },
+        "home": {
+          "team": "Anaheim Ducks",
+          "abbr": "ANA"
+        },
+        "shortName": "NJ @ ANA",
+        "name": "New Jersey Devils at Anaheim Ducks",
+        "status": "Scheduled",
+        "date": "2027-01-01T21:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Philadelphia Flyers",
+          "abbr": "PHI"
+        },
+        "home": {
+          "team": "San Jose Sharks",
+          "abbr": "SJ"
+        },
+        "shortName": "PHI @ SJ",
+        "name": "Philadelphia Flyers at San Jose Sharks",
+        "status": "Scheduled",
+        "date": "2027-01-01T21:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Minnesota Wild",
+          "abbr": "MIN"
+        },
+        "home": {
+          "team": "Pittsburgh Penguins",
+          "abbr": "PIT"
+        },
+        "shortName": "MIN @ PIT",
+        "name": "Minnesota Wild at Pittsburgh Penguins",
+        "status": "Scheduled",
+        "date": "2027-01-01T23:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Montreal Canadiens",
+          "abbr": "MTL"
+        },
+        "home": {
+          "team": "Florida Panthers",
+          "abbr": "FLA"
+        },
+        "shortName": "MTL @ FLA",
+        "name": "Montreal Canadiens at Florida Panthers",
+        "status": "Scheduled",
+        "date": "2027-01-02T18:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Edmonton Oilers",
+          "abbr": "EDM"
+        },
+        "home": {
+          "team": "Detroit Red Wings",
+          "abbr": "DET"
+        },
+        "shortName": "EDM @ DET",
+        "name": "Edmonton Oilers at Detroit Red Wings",
+        "status": "Scheduled",
+        "date": "2027-01-02T20:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Buffalo Sabres",
+          "abbr": "BUF"
+        },
+        "home": {
+          "team": "Tampa Bay Lightning",
+          "abbr": "TB"
+        },
+        "shortName": "BUF @ TB",
+        "name": "Buffalo Sabres at Tampa Bay Lightning",
+        "status": "Scheduled",
+        "date": "2027-01-03T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Ottawa Senators",
+          "abbr": "OTT"
+        },
+        "home": {
+          "team": "Washington Capitals",
+          "abbr": "WSH"
+        },
+        "shortName": "OTT @ WSH",
+        "name": "Ottawa Senators at Washington Capitals",
+        "status": "Scheduled",
+        "date": "2027-01-03T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Nashville Predators",
+          "abbr": "NSH"
+        },
+        "home": {
+          "team": "Carolina Hurricanes",
+          "abbr": "CAR"
+        },
+        "shortName": "NSH @ CAR",
+        "name": "Nashville Predators at Carolina Hurricanes",
+        "status": "Scheduled",
+        "date": "2027-01-03T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Boston Bruins",
+          "abbr": "BOS"
+        },
+        "home": {
+          "team": "Columbus Blue Jackets",
+          "abbr": "CBJ"
+        },
+        "shortName": "BOS @ CBJ",
+        "name": "Boston Bruins at Columbus Blue Jackets",
+        "status": "Scheduled",
+        "date": "2027-01-03T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "St. Louis Blues",
+          "abbr": "STL"
+        },
+        "home": {
+          "team": "Minnesota Wild",
+          "abbr": "MIN"
+        },
+        "shortName": "STL @ MIN",
+        "name": "St. Louis Blues at Minnesota Wild",
+        "status": "Scheduled",
+        "date": "2027-01-03T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Calgary Flames",
+          "abbr": "CGY"
+        },
+        "home": {
+          "team": "Winnipeg Jets",
+          "abbr": "WPG"
+        },
+        "shortName": "CGY @ WPG",
+        "name": "Calgary Flames at Winnipeg Jets",
+        "status": "Scheduled",
+        "date": "2027-01-03T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Toronto Maple Leafs",
+          "abbr": "TOR"
+        },
+        "home": {
+          "team": "San Jose Sharks",
+          "abbr": "SJ"
+        },
+        "shortName": "TOR @ SJ",
+        "name": "Toronto Maple Leafs at San Jose Sharks",
+        "status": "Scheduled",
+        "date": "2027-01-03T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Chicago Blackhawks",
+          "abbr": "CHI"
+        },
+        "home": {
+          "team": "Dallas Stars",
+          "abbr": "DAL"
+        },
+        "shortName": "CHI @ DAL",
+        "name": "Chicago Blackhawks at Dallas Stars",
+        "status": "Scheduled",
+        "date": "2027-01-03T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "New Jersey Devils",
+          "abbr": "NJ"
+        },
+        "home": {
+          "team": "Los Angeles Kings",
+          "abbr": "LA"
+        },
+        "shortName": "NJ @ LA",
+        "name": "New Jersey Devils at Los Angeles Kings",
+        "status": "Scheduled",
+        "date": "2027-01-03T02:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Vancouver Canucks",
+          "abbr": "VAN"
+        },
+        "home": {
+          "team": "Utah Mammoth",
+          "abbr": "UTA"
+        },
+        "shortName": "VAN @ UTA",
+        "name": "Vancouver Canucks at Utah Mammoth",
+        "status": "Scheduled",
+        "date": "2027-01-03T03:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Colorado Avalanche",
+          "abbr": "COL"
+        },
+        "home": {
+          "team": "Vegas Golden Knights",
+          "abbr": "VGK"
+        },
+        "shortName": "COL @ VGK",
+        "name": "Colorado Avalanche at Vegas Golden Knights",
+        "status": "Scheduled",
+        "date": "2027-01-03T03:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "New York Islanders",
+          "abbr": "NYI"
+        },
+        "home": {
+          "team": "Seattle Kraken",
+          "abbr": "SEA"
+        },
+        "shortName": "NYI @ SEA",
+        "name": "New York Islanders at Seattle Kraken",
+        "status": "Scheduled",
+        "date": "2027-01-03T03:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Edmonton Oilers",
+          "abbr": "EDM"
+        },
+        "home": {
+          "team": "Pittsburgh Penguins",
+          "abbr": "PIT"
+        },
+        "shortName": "EDM @ PIT",
+        "name": "Edmonton Oilers at Pittsburgh Penguins",
+        "status": "Scheduled",
+        "date": "2027-01-03T20:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Columbus Blue Jackets",
+          "abbr": "CBJ"
+        },
+        "home": {
+          "team": "New York Rangers",
+          "abbr": "NYR"
+        },
+        "shortName": "CBJ @ NYR",
+        "name": "Columbus Blue Jackets at New York Rangers",
+        "status": "Scheduled",
+        "date": "2027-01-03T23:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Calgary Flames",
+          "abbr": "CGY"
+        },
+        "home": {
+          "team": "St. Louis Blues",
+          "abbr": "STL"
+        },
+        "shortName": "CGY @ STL",
+        "name": "Calgary Flames at St. Louis Blues",
+        "status": "Scheduled",
+        "date": "2027-01-04T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Philadelphia Flyers",
+          "abbr": "PHI"
+        },
+        "home": {
+          "team": "Anaheim Ducks",
+          "abbr": "ANA"
+        },
+        "shortName": "PHI @ ANA",
+        "name": "Philadelphia Flyers at Anaheim Ducks",
+        "status": "Scheduled",
+        "date": "2027-01-04T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Vancouver Canucks",
+          "abbr": "VAN"
+        },
+        "home": {
+          "team": "Seattle Kraken",
+          "abbr": "SEA"
+        },
+        "shortName": "VAN @ SEA",
+        "name": "Vancouver Canucks at Seattle Kraken",
+        "status": "Scheduled",
+        "date": "2027-01-04T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Winnipeg Jets",
+          "abbr": "WPG"
+        },
+        "home": {
+          "team": "Buffalo Sabres",
+          "abbr": "BUF"
+        },
+        "shortName": "WPG @ BUF",
+        "name": "Winnipeg Jets at Buffalo Sabres",
+        "status": "Scheduled",
+        "date": "2027-01-05T00:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Chicago Blackhawks",
+          "abbr": "CHI"
+        },
+        "home": {
+          "team": "Montreal Canadiens",
+          "abbr": "MTL"
+        },
+        "shortName": "CHI @ MTL",
+        "name": "Chicago Blackhawks at Montreal Canadiens",
+        "status": "Scheduled",
+        "date": "2027-01-05T00:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Toronto Maple Leafs",
+          "abbr": "TOR"
+        },
+        "home": {
+          "team": "Washington Capitals",
+          "abbr": "WSH"
+        },
+        "shortName": "TOR @ WSH",
+        "name": "Toronto Maple Leafs at Washington Capitals",
+        "status": "Scheduled",
+        "date": "2027-01-05T00:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Detroit Red Wings",
+          "abbr": "DET"
+        },
+        "home": {
+          "team": "Dallas Stars",
+          "abbr": "DAL"
+        },
+        "shortName": "DET @ DAL",
+        "name": "Detroit Red Wings at Dallas Stars",
+        "status": "Scheduled",
+        "date": "2027-01-05T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Vegas Golden Knights",
+          "abbr": "VGK"
+        },
+        "home": {
+          "team": "Colorado Avalanche",
+          "abbr": "COL"
+        },
+        "shortName": "VGK @ COL",
+        "name": "Vegas Golden Knights at Colorado Avalanche",
+        "status": "Scheduled",
+        "date": "2027-01-05T02:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Philadelphia Flyers",
+          "abbr": "PHI"
+        },
+        "home": {
+          "team": "Los Angeles Kings",
+          "abbr": "LA"
+        },
+        "shortName": "PHI @ LA",
+        "name": "Philadelphia Flyers at Los Angeles Kings",
+        "status": "Scheduled",
+        "date": "2027-01-05T03:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "New Jersey Devils",
+          "abbr": "NJ"
+        },
+        "home": {
+          "team": "San Jose Sharks",
+          "abbr": "SJ"
+        },
+        "shortName": "NJ @ SJ",
+        "name": "New Jersey Devils at San Jose Sharks",
+        "status": "Scheduled",
+        "date": "2027-01-05T03:00Z",
+        "odds": null
+      }
+    ],
+    "NBA": [
+      {
+        "away": {
+          "team": "Chicago Bulls",
+          "abbr": "CHI"
+        },
+        "home": {
+          "team": "Atlanta Hawks",
+          "abbr": "ATL"
+        },
+        "shortName": "CHI @ ATL",
+        "name": "Chicago Bulls at Atlanta Hawks",
+        "status": "Scheduled",
+        "date": "2026-12-30T00:00Z",
+        "odds": {
+          "spread_details": "ATL -5.5",
+          "overUnder": 233.5
+        }
+      },
+      {
+        "away": {
+          "team": "Orlando Magic",
+          "abbr": "ORL"
+        },
+        "home": {
+          "team": "Charlotte Hornets",
+          "abbr": "CHA"
+        },
+        "shortName": "ORL @ CHA",
+        "name": "Orlando Magic at Charlotte Hornets",
+        "status": "Scheduled",
+        "date": "2026-12-30T00:00Z",
+        "odds": {
+          "spread_details": "CHA -1.5",
+          "overUnder": 204.5
+        }
+      },
+      {
+        "away": {
+          "team": "LA Clippers",
+          "abbr": "LAC"
+        },
+        "home": {
+          "team": "Indiana Pacers",
+          "abbr": "IND"
+        },
+        "shortName": "LAC @ IND",
+        "name": "LA Clippers at Indiana Pacers",
+        "status": "Scheduled",
+        "date": "2026-12-30T00:00Z",
+        "odds": {
+          "spread_details": "IND -8.5",
+          "overUnder": 223.5
+        }
+      },
+      {
+        "away": {
+          "team": "Miami Heat",
+          "abbr": "MIA"
+        },
+        "home": {
+          "team": "Dallas Mavericks",
+          "abbr": "DAL"
+        },
+        "shortName": "MIA @ DAL",
+        "name": "Miami Heat at Dallas Mavericks",
+        "status": "Scheduled",
+        "date": "2026-12-30T01:00Z",
+        "odds": {
+          "spread_details": "MIA -1.5",
+          "overUnder": 231.5
+        }
+      },
+      {
+        "away": {
+          "team": "San Antonio Spurs",
+          "abbr": "SA"
+        },
+        "home": {
+          "team": "Memphis Grizzlies",
+          "abbr": "MEM"
+        },
+        "shortName": "SA @ MEM",
+        "name": "San Antonio Spurs at Memphis Grizzlies",
+        "status": "Scheduled",
+        "date": "2026-12-30T01:00Z",
+        "odds": {
+          "spread_details": "SA -3.5",
+          "overUnder": 218.5
+        }
+      },
+      {
+        "away": {
+          "team": "Milwaukee Bucks",
+          "abbr": "MIL"
+        },
+        "home": {
+          "team": "Oklahoma City Thunder",
+          "abbr": "OKC"
+        },
+        "shortName": "MIL @ OKC",
+        "name": "Milwaukee Bucks at Oklahoma City Thunder",
+        "status": "Scheduled",
+        "date": "2026-12-30T01:00Z",
+        "odds": {
+          "spread_details": "OKC -12.5",
+          "overUnder": 226.5
+        }
+      },
+      {
+        "away": {
+          "team": "Brooklyn Nets",
+          "abbr": "BKN"
+        },
+        "home": {
+          "team": "Portland Trail Blazers",
+          "abbr": "POR"
+        },
+        "shortName": "BKN @ POR",
+        "name": "Brooklyn Nets at Portland Trail Blazers",
+        "status": "Scheduled",
+        "date": "2026-12-30T03:00Z",
+        "odds": {
+          "spread_details": "POR -8.5",
+          "overUnder": 221.5
+        }
+      },
+      {
+        "away": {
+          "team": "Philadelphia 76ers",
+          "abbr": "PHI"
+        },
+        "home": {
+          "team": "Sacramento Kings",
+          "abbr": "SAC"
+        },
+        "shortName": "PHI @ SAC",
+        "name": "Philadelphia 76ers at Sacramento Kings",
+        "status": "Scheduled",
+        "date": "2026-12-30T03:00Z",
+        "odds": {
+          "spread_details": "PHI -9.5",
+          "overUnder": 228.5
+        }
+      },
+      {
+        "away": {
+          "team": "Houston Rockets",
+          "abbr": "HOU"
+        },
+        "home": {
+          "team": "Los Angeles Lakers",
+          "abbr": "LAL"
+        },
+        "shortName": "HOU @ LAL",
+        "name": "Houston Rockets at Los Angeles Lakers",
+        "status": "Scheduled",
+        "date": "2026-12-30T03:30Z",
+        "odds": {
+          "spread_details": "HOU -3.5",
+          "overUnder": 226.5
+        }
+      },
+      {
+        "away": {
+          "team": "New Orleans Pelicans",
+          "abbr": "NO"
+        },
+        "home": {
+          "team": "Detroit Pistons",
+          "abbr": "DET"
+        },
+        "shortName": "NO @ DET",
+        "name": "New Orleans Pelicans at Detroit Pistons",
+        "status": "Scheduled",
+        "date": "2026-12-31T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Washington Wizards",
+          "abbr": "WSH"
+        },
+        "home": {
+          "team": "Toronto Raptors",
+          "abbr": "TOR"
+        },
+        "shortName": "WSH @ TOR",
+        "name": "Washington Wizards at Toronto Raptors",
+        "status": "Scheduled",
+        "date": "2026-12-31T00:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Boston Celtics",
+          "abbr": "BOS"
+        },
+        "home": {
+          "team": "Chicago Bulls",
+          "abbr": "CHI"
+        },
+        "shortName": "BOS @ CHI",
+        "name": "Boston Celtics at Chicago Bulls",
+        "status": "Scheduled",
+        "date": "2026-12-31T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Philadelphia 76ers",
+          "abbr": "PHI"
+        },
+        "home": {
+          "team": "Phoenix Suns",
+          "abbr": "PHX"
+        },
+        "shortName": "PHI @ PHX",
+        "name": "Philadelphia 76ers at Phoenix Suns",
+        "status": "Scheduled",
+        "date": "2026-12-31T02:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "New York Knicks",
+          "abbr": "NY"
+        },
+        "home": {
+          "team": "Utah Jazz",
+          "abbr": "UTAH"
+        },
+        "shortName": "NY @ UTAH",
+        "name": "New York Knicks at Utah Jazz",
+        "status": "Scheduled",
+        "date": "2026-12-31T02:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Houston Rockets",
+          "abbr": "HOU"
+        },
+        "home": {
+          "team": "Golden State Warriors",
+          "abbr": "GS"
+        },
+        "shortName": "HOU @ GS",
+        "name": "Houston Rockets at Golden State Warriors",
+        "status": "Scheduled",
+        "date": "2026-12-31T03:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "San Antonio Spurs",
+          "abbr": "SA"
+        },
+        "home": {
+          "team": "Charlotte Hornets",
+          "abbr": "CHA"
+        },
+        "shortName": "SA @ CHA",
+        "name": "San Antonio Spurs at Charlotte Hornets",
+        "status": "Scheduled",
+        "date": "2026-12-31T18:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Milwaukee Bucks",
+          "abbr": "MIL"
+        },
+        "home": {
+          "team": "Atlanta Hawks",
+          "abbr": "ATL"
+        },
+        "shortName": "MIL @ ATL",
+        "name": "Milwaukee Bucks at Atlanta Hawks",
+        "status": "Scheduled",
+        "date": "2026-12-31T20:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "LA Clippers",
+          "abbr": "LAC"
+        },
+        "home": {
+          "team": "Cleveland Cavaliers",
+          "abbr": "CLE"
+        },
+        "shortName": "LAC @ CLE",
+        "name": "LA Clippers at Cleveland Cavaliers",
+        "status": "Scheduled",
+        "date": "2026-12-31T20:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Orlando Magic",
+          "abbr": "ORL"
+        },
+        "home": {
+          "team": "Indiana Pacers",
+          "abbr": "IND"
+        },
+        "shortName": "ORL @ IND",
+        "name": "Orlando Magic at Indiana Pacers",
+        "status": "Scheduled",
+        "date": "2026-12-31T20:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Denver Nuggets",
+          "abbr": "DEN"
+        },
+        "home": {
+          "team": "Minnesota Timberwolves",
+          "abbr": "MIN"
+        },
+        "shortName": "DEN @ MIN",
+        "name": "Denver Nuggets at Minnesota Timberwolves",
+        "status": "Scheduled",
+        "date": "2026-12-31T21:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Brooklyn Nets",
+          "abbr": "BKN"
+        },
+        "home": {
+          "team": "Sacramento Kings",
+          "abbr": "SAC"
+        },
+        "shortName": "BKN @ SAC",
+        "name": "Brooklyn Nets at Sacramento Kings",
+        "status": "Scheduled",
+        "date": "2026-12-31T23:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Los Angeles Lakers",
+          "abbr": "LAL"
+        },
+        "home": {
+          "team": "New Orleans Pelicans",
+          "abbr": "NO"
+        },
+        "shortName": "LAL @ NO",
+        "name": "Los Angeles Lakers at New Orleans Pelicans",
+        "status": "Scheduled",
+        "date": "2027-01-01T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Miami Heat",
+          "abbr": "MIA"
+        },
+        "home": {
+          "team": "Oklahoma City Thunder",
+          "abbr": "OKC"
+        },
+        "shortName": "MIA @ OKC",
+        "name": "Miami Heat at Oklahoma City Thunder",
+        "status": "Scheduled",
+        "date": "2027-01-01T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "New York Knicks",
+          "abbr": "NY"
+        },
+        "home": {
+          "team": "Phoenix Suns",
+          "abbr": "PHX"
+        },
+        "shortName": "NY @ PHX",
+        "name": "New York Knicks at Phoenix Suns",
+        "status": "Scheduled",
+        "date": "2027-01-01T02:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "San Antonio Spurs",
+          "abbr": "SA"
+        },
+        "home": {
+          "team": "Washington Wizards",
+          "abbr": "WSH"
+        },
+        "shortName": "SA @ WSH",
+        "name": "San Antonio Spurs at Washington Wizards",
+        "status": "Scheduled",
+        "date": "2027-01-01T22:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Orlando Magic",
+          "abbr": "ORL"
+        },
+        "home": {
+          "team": "Detroit Pistons",
+          "abbr": "DET"
+        },
+        "shortName": "ORL @ DET",
+        "name": "Orlando Magic at Detroit Pistons",
+        "status": "Scheduled",
+        "date": "2027-01-02T00:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "LA Clippers",
+          "abbr": "LAC"
+        },
+        "home": {
+          "team": "Toronto Raptors",
+          "abbr": "TOR"
+        },
+        "shortName": "LAC @ TOR",
+        "name": "LA Clippers at Toronto Raptors",
+        "status": "Scheduled",
+        "date": "2027-01-02T00:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Philadelphia 76ers",
+          "abbr": "PHI"
+        },
+        "home": {
+          "team": "Milwaukee Bucks",
+          "abbr": "MIL"
+        },
+        "shortName": "PHI @ MIL",
+        "name": "Philadelphia 76ers at Milwaukee Bucks",
+        "status": "Scheduled",
+        "date": "2027-01-02T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Dallas Mavericks",
+          "abbr": "DAL"
+        },
+        "home": {
+          "team": "Houston Rockets",
+          "abbr": "HOU"
+        },
+        "shortName": "DAL @ HOU",
+        "name": "Dallas Mavericks at Houston Rockets",
+        "status": "Scheduled",
+        "date": "2027-01-02T01:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Boston Celtics",
+          "abbr": "BOS"
+        },
+        "home": {
+          "team": "Utah Jazz",
+          "abbr": "UTAH"
+        },
+        "shortName": "BOS @ UTAH",
+        "name": "Boston Celtics at Utah Jazz",
+        "status": "Scheduled",
+        "date": "2027-01-02T02:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Cleveland Cavaliers",
+          "abbr": "CLE"
+        },
+        "home": {
+          "team": "Charlotte Hornets",
+          "abbr": "CHA"
+        },
+        "shortName": "CLE @ CHA",
+        "name": "Cleveland Cavaliers at Charlotte Hornets",
+        "status": "Scheduled",
+        "date": "2027-01-02T18:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "New York Knicks",
+          "abbr": "NY"
+        },
+        "home": {
+          "team": "Denver Nuggets",
+          "abbr": "DEN"
+        },
+        "shortName": "NY @ DEN",
+        "name": "New York Knicks at Denver Nuggets",
+        "status": "Scheduled",
+        "date": "2027-01-02T22:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Minnesota Timberwolves",
+          "abbr": "MIN"
+        },
+        "home": {
+          "team": "Indiana Pacers",
+          "abbr": "IND"
+        },
+        "shortName": "MIN @ IND",
+        "name": "Minnesota Timberwolves at Indiana Pacers",
+        "status": "Scheduled",
+        "date": "2027-01-03T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Miami Heat",
+          "abbr": "MIA"
+        },
+        "home": {
+          "team": "New Orleans Pelicans",
+          "abbr": "NO"
+        },
+        "shortName": "MIA @ NO",
+        "name": "Miami Heat at New Orleans Pelicans",
+        "status": "Scheduled",
+        "date": "2027-01-03T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Dallas Mavericks",
+          "abbr": "DAL"
+        },
+        "home": {
+          "team": "Atlanta Hawks",
+          "abbr": "ATL"
+        },
+        "shortName": "DAL @ ATL",
+        "name": "Dallas Mavericks at Atlanta Hawks",
+        "status": "Scheduled",
+        "date": "2027-01-03T00:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Los Angeles Lakers",
+          "abbr": "LAL"
+        },
+        "home": {
+          "team": "Chicago Bulls",
+          "abbr": "CHI"
+        },
+        "shortName": "LAL @ CHI",
+        "name": "Los Angeles Lakers at Chicago Bulls",
+        "status": "Scheduled",
+        "date": "2027-01-03T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Utah Jazz",
+          "abbr": "UTAH"
+        },
+        "home": {
+          "team": "Oklahoma City Thunder",
+          "abbr": "OKC"
+        },
+        "shortName": "UTAH @ OKC",
+        "name": "Utah Jazz at Oklahoma City Thunder",
+        "status": "Scheduled",
+        "date": "2027-01-03T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Brooklyn Nets",
+          "abbr": "BKN"
+        },
+        "home": {
+          "team": "Golden State Warriors",
+          "abbr": "GS"
+        },
+        "shortName": "BKN @ GS",
+        "name": "Brooklyn Nets at Golden State Warriors",
+        "status": "Scheduled",
+        "date": "2027-01-03T01:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Sacramento Kings",
+          "abbr": "SAC"
+        },
+        "home": {
+          "team": "Phoenix Suns",
+          "abbr": "PHX"
+        },
+        "shortName": "SAC @ PHX",
+        "name": "Sacramento Kings at Phoenix Suns",
+        "status": "Scheduled",
+        "date": "2027-01-03T02:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Boston Celtics",
+          "abbr": "BOS"
+        },
+        "home": {
+          "team": "Portland Trail Blazers",
+          "abbr": "POR"
+        },
+        "shortName": "BOS @ POR",
+        "name": "Boston Celtics at Portland Trail Blazers",
+        "status": "Scheduled",
+        "date": "2027-01-03T03:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Detroit Pistons",
+          "abbr": "DET"
+        },
+        "home": {
+          "team": "Denver Nuggets",
+          "abbr": "DEN"
+        },
+        "shortName": "DET @ DEN",
+        "name": "Detroit Pistons at Denver Nuggets",
+        "status": "Scheduled",
+        "date": "2027-01-03T22:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Charlotte Hornets",
+          "abbr": "CHA"
+        },
+        "home": {
+          "team": "Milwaukee Bucks",
+          "abbr": "MIL"
+        },
+        "shortName": "CHA @ MIL",
+        "name": "Charlotte Hornets at Milwaukee Bucks",
+        "status": "Scheduled",
+        "date": "2027-01-03T22:30Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Memphis Grizzlies",
+          "abbr": "MEM"
+        },
+        "home": {
+          "team": "Orlando Magic",
+          "abbr": "ORL"
+        },
+        "shortName": "MEM @ ORL",
+        "name": "Memphis Grizzlies at Orlando Magic",
+        "status": "Scheduled",
+        "date": "2027-01-03T23:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Los Angeles Lakers",
+          "abbr": "LAL"
+        },
+        "home": {
+          "team": "Toronto Raptors",
+          "abbr": "TOR"
+        },
+        "shortName": "LAL @ TOR",
+        "name": "Los Angeles Lakers at Toronto Raptors",
+        "status": "Scheduled",
+        "date": "2027-01-04T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "LA Clippers",
+          "abbr": "LAC"
+        },
+        "home": {
+          "team": "Washington Wizards",
+          "abbr": "WSH"
+        },
+        "shortName": "LAC @ WSH",
+        "name": "LA Clippers at Washington Wizards",
+        "status": "Scheduled",
+        "date": "2027-01-04T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Cleveland Cavaliers",
+          "abbr": "CLE"
+        },
+        "home": {
+          "team": "Houston Rockets",
+          "abbr": "HOU"
+        },
+        "shortName": "CLE @ HOU",
+        "name": "Cleveland Cavaliers at Houston Rockets",
+        "status": "Scheduled",
+        "date": "2027-01-04T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "San Antonio Spurs",
+          "abbr": "SA"
+        },
+        "home": {
+          "team": "Minnesota Timberwolves",
+          "abbr": "MIN"
+        },
+        "shortName": "SA @ MIN",
+        "name": "San Antonio Spurs at Minnesota Timberwolves",
+        "status": "Scheduled",
+        "date": "2027-01-04T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Sacramento Kings",
+          "abbr": "SAC"
+        },
+        "home": {
+          "team": "Oklahoma City Thunder",
+          "abbr": "OKC"
+        },
+        "shortName": "SAC @ OKC",
+        "name": "Sacramento Kings at Oklahoma City Thunder",
+        "status": "Scheduled",
+        "date": "2027-01-04T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Chicago Bulls",
+          "abbr": "CHI"
+        },
+        "home": {
+          "team": "Indiana Pacers",
+          "abbr": "IND"
+        },
+        "shortName": "CHI @ IND",
+        "name": "Chicago Bulls at Indiana Pacers",
+        "status": "Scheduled",
+        "date": "2027-01-05T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Atlanta Hawks",
+          "abbr": "ATL"
+        },
+        "home": {
+          "team": "Philadelphia 76ers",
+          "abbr": "PHI"
+        },
+        "shortName": "ATL @ PHI",
+        "name": "Atlanta Hawks at Philadelphia 76ers",
+        "status": "Scheduled",
+        "date": "2027-01-05T00:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Dallas Mavericks",
+          "abbr": "DAL"
+        },
+        "home": {
+          "team": "New Orleans Pelicans",
+          "abbr": "NO"
+        },
+        "shortName": "DAL @ NO",
+        "name": "Dallas Mavericks at New Orleans Pelicans",
+        "status": "Scheduled",
+        "date": "2027-01-05T01:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Boston Celtics",
+          "abbr": "BOS"
+        },
+        "home": {
+          "team": "Phoenix Suns",
+          "abbr": "PHX"
+        },
+        "shortName": "BOS @ PHX",
+        "name": "Boston Celtics at Phoenix Suns",
+        "status": "Scheduled",
+        "date": "2027-01-05T02:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "Brooklyn Nets",
+          "abbr": "BKN"
+        },
+        "home": {
+          "team": "Utah Jazz",
+          "abbr": "UTAH"
+        },
+        "shortName": "BKN @ UTAH",
+        "name": "Brooklyn Nets at Utah Jazz",
+        "status": "Scheduled",
+        "date": "2027-01-05T02:00Z",
+        "odds": null
+      },
+      {
+        "away": {
+          "team": "New York Knicks",
+          "abbr": "NY"
+        },
+        "home": {
+          "team": "Portland Trail Blazers",
+          "abbr": "POR"
+        },
+        "shortName": "NY @ POR",
+        "name": "New York Knicks at Portland Trail Blazers",
+        "status": "Scheduled",
+        "date": "2027-01-05T03:00Z",
+        "odds": null
+      }
+    ]
+  }
+}
