@@ -1,1 +1,28 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "finished_yesterday": {
+    "NFL": [
+      {
+        "away": {
+          "team": "New England Patriots",
+          "abbr": "NE",
+          "score": 23
+        },
+        "home": {
+          "team": "Kansas City Chiefs",
+          "abbr": "KC",
+          "score": 20
+        },
+        "shortName": "NE @ KC",
+          "name": "New England Patriots at Kansas City Chiefs",
+        "status": "Final",
+        "closing_odds": {
+          "spread_details": "KC -11.5",
+          "overUnder": 37.5,
+          "awayMoneyline": 495,
+          "homeMoneyline": -680
+        },
+        "date": "2026-12-22T01:15Z"
+      }
+    ]
+  }
+}
